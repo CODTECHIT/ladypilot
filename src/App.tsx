@@ -630,8 +630,8 @@ const MockMap = ({ children, className = "", useStatic = false }: { children?: R
 
 const VehicleIllustration = ({ type, size = 48, className = "" }: { type: 'bike' | 'auto' | 'car', size?: number, className?: string }) => {
   const images = {
-    bike: "https://images.unsplash.com/photo-1558981403-c5f91cbba527?auto=format&fit=crop&q=80&w=200&h=200",
-    auto: "https://images.unsplash.com/photo-1566847438217-76e82d383f84?auto=format&fit=crop&q=80&w=200&h=200",
+    bike: "/bike.png",
+    auto: "/auto.png",
     car: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=200&h=200"
   };
 
