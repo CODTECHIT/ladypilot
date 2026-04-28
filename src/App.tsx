@@ -1866,11 +1866,11 @@ export default function App() {
 
   const renderScreen = () => {
     switch (currentScreen) {
-      case 'C1': return <SplashScreen onComplete={() => navigate('C2')} role={role} setRole={setRole} />;
+      case 'C1': return <SplashScreen onComplete={() => navigate(role === 'captain' ? 'D1' : 'C2')} role={role} setRole={setRole} />;
       case 'C2': return <OnboardingScreen onNext={() => navigate('C3')} onLogin={() => navigate('C3')} />;
       case 'C3': return <PhoneEntryScreen onNext={() => navigate('C4')} />;
-      case 'C4': return <OTPVerificationScreen onVerify={() => navigate('C5')} />;
-      case 'C5': return <SignUpScreen onSignUp={() => navigate('C6')} onSwitchMode={() => { setRole('captain'); navigate('C1'); }} />;
+      case 'C4': return <OTPVerificationScreen onVerify={() => navigate(role === 'captain' ? 'D4' : 'C5')} />;
+      case 'C5': return <SignUpScreen onSignUp={() => navigate('C6')} onSwitchMode={() => { setRole('captain'); navigate('D1'); }} />;
       case 'C6': return <EmailVerifyScreen onNext={() => navigate('C7')} />;
       case 'C7': return <LocationPermissionScreen onAllow={() => navigate('C8')} />;
       case 'C8': return <HomeScreen onSearch={() => navigate('C9')} />;
