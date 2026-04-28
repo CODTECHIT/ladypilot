@@ -1918,10 +1918,10 @@ export default function App() {
       </div>
 
       {/* Mobile App Frame */}
-      <div className="relative w-[390px] h-[844px] bg-white rounded-[40px] shadow-2xl overflow-hidden border-[8px] border-[#1A1A2E] app-container">
+      <div className="relative w-[390px] h-[844px] bg-white rounded-[40px] shadow-2xl overflow-hidden border-[8px] border-[#1A1A2E] app-container flex flex-col">
         {['C1', 'C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'D4', 'D5', 'D6', 'D8'].includes(currentScreen) === false && <StatusBar light={['C1', 'D1', 'C14', 'C18', 'D10'].includes(currentScreen)} role={role} />}
-        <div className={`${['C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'D4', 'D5', 'D6', 'D8', 'D10'].includes(currentScreen) ? 'h-full' : 'h-[800px]'} overflow-y-auto app-container flex flex-col`}>
-          <div className="flex-1 relative">
+        <div className="flex-1 flex flex-col overflow-hidden relative w-full">
+          <div className="flex-1 relative overflow-y-auto app-container">
             <AnimatePresence mode="wait">
               <motion.div
                 key={currentScreen}
